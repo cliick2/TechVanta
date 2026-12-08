@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechVanta | How the Internet Actually Works</title>
+<meta name="description" content="Follow a web page from your tap to your screen. TechVanta explains DNS, servers, encryption and Wi-Fi in simple words.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<!-- Paste your Google tag / AdSense script here -->
+<style>
+:root{--deep:#06363d;--teal:#0b7a75;--coral:#ff6f59;--ice:#e9f6f4;--text:#16282b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Source Serif 4',Georgia,serif;font-size:1.1rem;line-height:1.75;color:var(--text);background:#fff}
+h1,h2,h3,.logo,aside{font-family:Sora,Arial,sans-serif;line-height:1.25}
+.layout{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+aside{background:var(--deep);color:#fff;padding:30px 24px;position:sticky;top:0;height:100vh}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.35rem;font-weight:800;margin-bottom:34px}
+aside nav a{display:block;color:#cfe9e6;text-decoration:none;padding:9px 0;font-size:.95rem}
+aside nav a:hover{color:var(--coral)}
+.intro{background:var(--ice);padding:70px 7% 50px}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:800;max-width:14em;margin-bottom:18px}
+.intro p{max-width:36em}
+.intro svg{width:100%;max-width:780px;margin-top:34px;font:600 14px Sora,sans-serif}
+article{padding:56px 7%;border-bottom:1px solid #d5e8e5}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--teal);margin-bottom:16px}
+h3{font-size:1.05rem;margin:22px 0 4px}
+p,ul,dl{max-width:42em;margin-bottom:14px}
+ul{padding-left:22px}
+.note{border-left:6px solid var(--coral);background:var(--ice);padding:16px 20px;margin-top:20px}
+dt{font-family:Sora,Arial,sans-serif;font-weight:600;margin-top:16px}
+.ad{text-align:center;margin:20px auto;padding:0 16px}
+footer{background:var(--deep);color:#fff;padding:40px 7%}
+footer a{color:var(--coral);margin-right:20px}
+@media(max-width:800px){.layout{display:block}aside{position:static;height:auto}.logo{margin-bottom:10px}aside nav a{display:inline-block;margin-right:16px}}
+</style>
+</head>
+<body>
+<div class="layout">
+
+<aside>
+  <div class="logo">
+    <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#ff6f59"/><path d="M8 12l10 15 10-15" stroke="#fff" stroke-width="4" fill="none"/></svg>
+    TechVanta
+  </div>
+  <nav>
+    <a href="#journey">The journey of a page</a>
+    <a href="#dns">Names and addresses</a>
+    <a href="#packets">Data in packets</a>
+    <a href="#https">The padlock</a>
+    <a href="#wifi">Better home Wi-Fi</a>
+    <a href="#words">Word list</a>
+    <a href="#disclaimer">Disclaimer</a>
+  </nav>
+</aside>
+
+<main>
+<header class="intro">
+  <h1>What happens after you tap a link?</h1>
+  <p>A page can appear in a second or two, yet your request may travel through many machines on the way. This TechVanta guide follows that trip in everyday language.</p>
+  <svg viewBox="0 0 780 110" role="img" aria-label="Your device connects to a router, then a provider, then a server">
+    <path d="M80 45H700" stroke="#0b7a75" stroke-width="4" stroke-dasharray="10 8"/>
+    <g fill="#06363d"><circle cx="80" cy="45" r="30"/><circle cx="287" cy="45" r="30"/><circle cx="493" cy="45" r="30"/><circle cx="700" cy="45" r="30"/></g>
+    <circle cx="183" cy="45" r="9" fill="#ff6f59"/>
+    <g fill="#16282b" text-anchor="middle"><text x="80" y="100">Your device</text><text x="287" y="100">Router</text><text x="493" y="100">Provider</text><text x="700" y="100">Server</text></g>
+  </svg>
+</header>
+
+<div class="ad"><!-- Ad slot 1: paste ad code here --></div>
+
+<article id="journey">
+  <h2>The journey of a page</h2>
+  <p>Your browser first works out where the website lives. It then opens a connection, asks for the page and receives files in reply: text, styles, images and scripts. Finally it assembles those files into what you see.</p>
+  <p>If a page feels slow, the cause can be at any point: a weak Wi-Fi signal, a busy network, a distant server or very large files.</p>
+</article>
+
+<article id="dns">
+  <h2>Names and addresses</h2>
+  <p>People remember names, while computers route traffic using numbers called IP addresses. The Domain Name System, or DNS, connects the two, much like a contact list links a friend's name to a phone number.</p>
+  <p>Your device saves recent answers for a while, which is one reason a site you visit often can open faster.</p>
+</article>
+
+<article id="packets">
+  <h2>Data travels in packets</h2>
+  <p>Large files are cut into small pieces called packets. Each carries the destination address, and they can take different routes. At the other end they are put back in order.</p>
+  <p>With web connections, a missing piece is sent again. Live video calls often skip a lost piece instead, so you may notice a brief blur or gap.</p>
+</article>
+
+<div class="ad"><!-- Ad slot 2: paste ad code here --></div>
+
+<article id="https">
+  <h2>What the padlock means</h2>
+  <p>HTTPS encrypts the data between your browser and the website, so others on the network cannot easily read or change it.</p>
+  <div class="note">A padlock does not prove that a website is honest. Check the spelling of the address before entering a password or payment detail.</div>
+</article>
+
+<article id="wifi">
+  <h2>Better home Wi-Fi</h2>
+  <ul>
+    <li>Place the router high, in an open and central spot.</li>
+    <li>Keep it away from thick walls, metal objects and microwave ovens.</li>
+    <li>Use the 5 GHz band near the router for speed, and 2.4 GHz farther away for range.</li>
+    <li>Set a strong password with WPA2 or WPA3 security.</li>
+    <li>Install router firmware updates when they are available.</li>
+  </ul>
+  <h3>Speed and delay are different</h3>
+  <p>Bandwidth is how much data can move each second. Latency is how long a signal takes to respond. Downloads depend heavily on bandwidth, while calls and online games also need low latency.</p>
+</article>
+
+<article id="words">
+  <h2>Word list</h2>
+  <dl>
+    <dt>Browser</dt><dd>The app that requests and displays web pages.</dd>
+    <dt>Server</dt><dd>A computer that answers requests from other devices.</dd>
+    <dt>Router</dt><dd>The device that directs traffic between networks.</dd>
+    <dt>Cache</dt><dd>Saved copies that help things load faster next time.</dd>
+    <dt>CDN</dt><dd>A group of servers in many places that deliver files from a nearby location.</dd>
+  </dl>
+</article>
+
+<div class="ad"><!-- Ad slot 3: paste ad code here --></div>
+
+<article id="disclaimer">
+  <h2>Disclaimer</h2>
+  <p>TechVanta provides general educational information only. It is not professional networking or security advice, and results can differ by device, provider and setup. Check your manufacturer's official instructions before changing settings. Names of technologies belong to their respective owners, with no affiliation or endorsement implied. This page may show third-party ads, including ads from Google, which may use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p>
+</article>
+
+<footer>
+  <p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></p>
+  <p>© 2026 TechVanta. All rights reserved.</p>
+</footer>
+</main>
+</div>
+</body>
+</html>
